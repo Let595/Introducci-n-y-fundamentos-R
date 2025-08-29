@@ -46,3 +46,4 @@ resultado
 # Ejercicio 10: Define una variable lógica, verdadero , con valor TRUE . Comprueba que su valor NO sea verdadero.
 verdadero <- TRUE
 !verdadero
+
